@@ -1,0 +1,51 @@
+{
+ "training_sites": 2109,
+ "india_test_landfill": 64,
+ "india_test_oil_gas": 103,
+ "world_regions_left_out": {
+  "auc": 0.9408246343363188,
+  "balanced_accuracy": 0.8612339833821124
+ },
+ "india": {
+  "auc": 0.8925970873786407,
+  "auc_95": [
+   0.843403434922479,
+   0.9421657209369998
+  ],
+  "balanced_accuracy": 0.7956614077669903,
+  "balanced_accuracy_95": [
+   0.7310670223205118,
+   0.8581928637406334
+  ],
+  "sure_sites": 68,
+  "right_when_sure": 0.9558823529411765
+ },
+ "india_land_cover_only": {
+  "auc": 0.8897148058252426,
+  "balanced_accuracy": 0.521313713592233
+ },
+ "own_labels_right": [
+  22,
+  28
+ ],
+ "carbon_mapper_over_nasa": {
+  "plumes": 485,
+  "median": 1.3283462122448728,
+  "within_factor_2": 0.7896907216494845
+ },
+ "india_sites": {
+  "oil_gas": 108,
+  "landfill": 66,
+  "coal": 7,
+  "power": 3,
+  "sewage": 1
+ },
+ "india_sites_seen_2_days": 115,
+ "india_sites_with_rate": 108,
+ "google_sources": {
+  "all": 419,
+  "supported_by_carbon_mapper": 72,
+  "high": 39,
+  "high_supported": 38
+ }
+}
